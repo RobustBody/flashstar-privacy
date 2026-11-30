@@ -54,3 +54,7 @@ FlashStar·闪电星（以下简称“本扩展”）是一款用于整理浏览
 
 如有任何隐私相关问题，请通过项目主页联系：
 https://github.com/RobustBody/flashstar-privacy/issues
+
+---
+
+**版权声明**：© 2026 RobustBody。本文档由 FlashStar·闪电星 的开发者发布并维护。
