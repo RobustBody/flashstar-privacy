@@ -1,0 +1,10 @@
+# FlashStar·闪电星 - 浏览器收藏夹整理工具
+# Copyright (c) 2026 RobustBody
+# Project: https://github.com/RobustBody
+
+# GitHub Pages 站点配置（可选）
+# 只需这一行即可让 index.md 渲染成带样式的正式页面。
+# 若只想上传一个文件，可不传本文件，仅传 index.md，Pages 仍会渲染出政策正文（无主题样式）。
+theme: jekyll-theme-cayman
+title: FlashStar·闪电星 隐私政策
+description: FlashStar·闪电星 浏览器扩展隐私政策
